@@ -17,11 +17,11 @@
 
 - 💬 Ask me about **Minecraft plugin configuration, plugin development, and Discord.js (TypeScript).**
 
-- 📫 How to reach me **admin@twiliscence.com or https://discord.gg/hDQG9zstqN**
+- 📫 How to reach me **Doren12345@twiliscence.com or https://discord.gg/hDQG9zstqN**
 
 - ⚡ Fun fact  
   - I own a commission Discord server: https://discord.gg/hDQG9zstqN  
-  - I also run a massive Minecraft server project: https://discord.gg/PAmWs2mdqu
+  - I also run a massive Minecraft server project: https://twiliscence.com
 
 - 👨‍💻 All of my projects are available at **[https://portfolio.twiliscence.com/doren12345](https://portfolio.twiliscence.com/doren12345/)**
 
